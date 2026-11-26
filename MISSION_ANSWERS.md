@@ -120,7 +120,7 @@ Client ──▶ Nginx (:80 / :443, rate limit + security headers)
 
 ### Exercise 3.1 & 3.2: Deploy Agent Part 6 (`06-lab-complete/`)
 
-- **Public URL:** `[PENDING_CLOUD_DEPLOY_URL — xem DEPLOYMENT.md sau khi deploy Railway/Render]`
+- **Public URL:** `https://day14-ai-agent-p1tj.onrender.com` (xem thêm [DEPLOYMENT.md](DEPLOYMENT.md) và ảnh trong `screenshots/`)
 - **So sánh `railway.toml` vs `render.yaml`:**
   - `railway.toml` dùng định dạng TOML ngắn gọn cho một service (`[build] builder = "DOCKERFILE"`, `[deploy] healthcheckPath = "/health"`, `restartPolicyType = "ON_FAILURE"`), còn biến môi trường và Redis add-on thường cấu hình qua dashboard hoặc Railway CLI (`railway variables set`).
   - `render.yaml` (Render Blueprint) dùng YAML mang tính Infrastructure-as-Code đầy đủ hơn: khai báo cả danh sách `services:` (`type: web`, `runtime: docker`, `healthCheckPath: /health`) lẫn `envVars:` trực tiếp trong file, hỗ trợ `generateValue: true` (tự sinh secret an toàn) hoặc `sync: false` (nhập thủ công trên dashboard để không hardcode secret vào Git), và có thể khai báo kèm managed Redis/Postgres trong cùng Blueprint.

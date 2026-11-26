@@ -1,21 +1,19 @@
 # Deployment Information
 
-> **Lưu ý:** Điền `<YOUR_PUBLIC_URL>` và chụp 3 ảnh (`screenshots/dashboard.png`, `screenshots/running.png`, `screenshots/test.png`) sau khi deploy `06-lab-complete/` lên Railway hoặc Render (cùng với managed Redis).
-
 ## Public URL
 
-`https://<YOUR_PUBLIC_URL>`
+`https://day14-ai-agent-p1tj.onrender.com`
 
 ## Platform
 
-Railway / Render (deploy từ thư mục `06-lab-complete/`)
+Render (deploy từ thư mục `06-lab-complete/`, kèm Render Key Value Redis)
 
 ## Test Commands (CP6 — Tự kiểm tra)
 
 Đặt biến môi trường trước khi chạy:
 
 ```bash
-export BASE="https://<YOUR_PUBLIC_URL>"
+export BASE="https://day14-ai-agent-p1tj.onrender.com"
 export AGENT_API_KEY="<YOUR_AGENT_API_KEY>"
 
 curl -sS -o /dev/null -w '%{http_code}\n' "$BASE/health"     # Expected: 200
